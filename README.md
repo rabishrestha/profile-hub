@@ -41,3 +41,5 @@ Just open `index.html` in a browser. No build step.
 
 See [`docs/unit2-checklist.md`](docs/unit2-checklist.md) for the list of
 HTML features each page demonstrates.
+
+See [`docs/git-help.md`](docs/git-help.md) for help with git.
