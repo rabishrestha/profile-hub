@@ -3,44 +3,62 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Profile of Asha Shrestha — student profile in Profile Hub.">
     <title>Asha Shrestha — Profile Hub</title>
 </head>
 <body>
 
-    <header class="site-header">
-        <nav class="main-nav" aria-label="Primary">
-            <ul>
-                <li><a href="../index.html">Home</a></li>
-                <li><a href="students.html">Students</a></li>
-                <li><a href="teachers.html">Teachers</a></li>
-            </ul>
-        </nav>
+    <!-- =================== HEADER =================== -->
+    <header id="site-header" class="site-header">
+        <figure class="brand">
+            <img src="../assets/images/logo.png" alt="Profile Hub logo" width="48" height="48">
+            <figcaption>Profile Hub</figcaption>
+        </figure>
+        <p><strong>CSC329</strong> — Web Technology · Unit 2 Prototype</p>
     </header>
 
+    <!-- =================== NAVIGATION =================== -->
+    <nav id="main-nav" class="main-nav" aria-label="Primary">
+        <ul>
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="students.html">Students</a></li>
+            <li><a href="teachers.html">Teachers</a></li>
+        </ul>
+    </nav>
+
+    <!-- =================== MAIN =================== -->
     <main id="main-content">
 
         <article id="profile" class="profile-card">
-            <header>
+
+            <!-- ------------- PROFILE HEADER ------------- -->
+            <header class="profile-header">
                 <h1>Asha Shrestha</h1>
-                <p class="subtitle">B.Sc. CSIT — 5th Semester</p>
+                <p class="subtitle">
+                    <strong>B.Sc. CSIT</strong> — 5th Semester
+                </p>
             </header>
 
-            <figure>
+            <!-- ------------- PHOTO ------------- -->
+            <figure class="profile-photo">
                 <img src="../assets/images/avatar-placeholder.png"
                      alt="Profile photo of Asha Shrestha"
-                     width="160" height="160">
+                     width="180" height="180">
                 <figcaption>Student photo</figcaption>
             </figure>
 
-            <section class="bio">
+            <!-- ------------- BIO ------------- -->
+            <section id="bio" class="bio">
                 <h2>Biography</h2>
                 <p>
                     Asha enjoys building small web projects and is currently
-                    learning <strong>HTML</strong> and the <em>document structure</em>.
+                    learning <strong>HTML</strong> and the
+                    <em>document structure</em>.
                 </p>
             </section>
 
-            <section class="details">
+            <!-- ------------- DETAILS ------------- -->
+            <section id="details" class="details">
                 <h2>Details</h2>
                 <dl>
                     <dt>Roll No.</dt><dd>101</dd>
@@ -51,9 +69,10 @@
                 </dl>
             </section>
 
-            <section class="courses">
+            <!-- ------------- COURSES ------------- -->
+            <section id="courses" class="teaching">
                 <h2>Enrolled Courses</h2>
-                <table border="1">
+                <table id="courses-table" class="data-table" border="1">
                     <caption>Current semester courses</caption>
                     <thead>
                         <tr>
@@ -67,21 +86,27 @@
                         <tr><td>CSC330</td><td>Operating Systems</td><td>3</td></tr>
                         <tr><td>CSC331</td><td>Computer Networks</td><td>3</td></tr>
                     </tbody>
+                    <tfoot>
+                        <tr><td colspan="3">Total: 3 courses · 9 credits</td></tr>
+                    </tfoot>
                 </table>
             </section>
 
-            <section class="actions">
+            <!-- ------------- ACTIONS ------------- -->
+            <section id="actions" class="actions">
                 <h2>Actions</h2>
                 <p>
-                    <a href="edit-student.html" class="btn-edit">Edit profile</a> |
-                    <a href="students.html">Back to list</a>
+                    <a href="edit-student.html" class="btn-edit">Edit profile</a>
+                    <a href="students.html" class="btn-cancel">Back to list</a>
                 </p>
             </section>
+
         </article>
 
     </main>
 
-    <footer class="site-footer">
+    <!-- =================== FOOTER =================== -->
+    <footer id="site-footer" class="site-footer">
         <p><a href="../index.html">&larr; Back to Home</a></p>
     </footer>
 
