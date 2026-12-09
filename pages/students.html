@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Students — Profile Hub</title>
+</head>
+<body>
+
+    <header class="site-header">
+        <h1>Students</h1>
+        <nav class="main-nav" aria-label="Primary">
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="students.html">Students</a></li>
+                <li><a href="teachers.html">Teachers</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main-content">
+
+        <section class="actions">
+            <h2>Actions</h2>
+            <p><a href="add-student.html" class="btn-add">+ Add new student</a></p>
+        </section>
+
+        <section class="list">
+            <h2>All Students</h2>
+
+            <table id="students-table" class="data-table" border="1">
+                <caption>Student roster — Semester 5, CSC329</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">#</th>
+                        <th scope="col">Name</th>
+                        <th scope="col">Roll&nbsp;No.</th>
+                        <th scope="col">Semester</th>
+                        <th scope="col">Email</th>
+                        <th scope="col">Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td><a href="student-detail.html">Asha Shrestha</a></td>
+                        <td>101</td>
+                        <td>5</td>
+                        <td><a href="mailto:asha@example.edu">asha@example.edu</a></td>
+                        <td>
+                            <a href="student-detail.html">View</a> |
+                            <a href="edit-student.html">Edit</a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td><a href="student-detail.html">Bikash Thapa</a></td>
+                        <td>102</td>
+                        <td>5</td>
+                        <td><a href="mailto:bikash@example.edu">bikash@example.edu</a></td>
+                        <td>
+                            <a href="student-detail.html">View</a> |
+                            <a href="edit-student.html">Edit</a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td><a href="student-detail.html">Chandani Rai</a></td>
+                        <td>103</td>
+                        <td>5</td>
+                        <td><a href="mailto:chandani@example.edu">chandani@example.edu</a></td>
+                        <td>
+                            <a href="student-detail.html">View</a> |
+                            <a href="edit-student.html">Edit</a>
+                        </td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <td colspan="6">Total: 3 students</td>
+                    </tr>
+                </tfoot>
+            </table>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <p><a href="../index.html">&larr; Back to Home</a></p>
+    </footer>
+
+</body>
+</html>

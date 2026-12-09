@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Add a new teacher profile — Profile Hub.">
+    <title>Add Teacher — Profile Hub</title>
+</head>
+<body>
+
+    <!-- =================== HEADER =================== -->
+    <header id="site-header" class="site-header">
+        <nav id="main-nav" class="main-nav" aria-label="Primary">
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="students.html">Students</a></li>
+                <li><a href="teachers.html">Teachers</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- =================== MAIN =================== -->
+    <main id="main-content">
+
+        <section id="form-section" class="form-section">
+            <h1>Add New Teacher</h1>
+            <p>
+                <small>Fields marked <span class="required-mark">*</span> are required.</small>
+            </p>
+
+            <!--
+                action is a placeholder endpoint. Will be wired to PHP in Unit 6.
+                onsubmit currently short-circuits so the static prototype does not navigate.
+            -->
+            <form id="teacher-form"
+                  class="form"
+                  action="/teachers/create"
+                  method="post"
+                  enctype="multipart/form-data"
+                  onsubmit="/* Unit 4 will validate here */ return false;">
+
+                <!-- ------------- PERSONAL INFO ------------- -->
+                <fieldset id="fieldset-personal" class="fieldset">
+                    <legend>Personal Information</legend>
+
+                    <p>
+                        <label for="fullname">Full Name <span class="required-mark">*</span></label><br>
+                        <input type="text"
+                               id="fullname"
+                               name="fullname"
+                               placeholder="e.g. Dr. Ram Prasad"
+                               required
+                               minlength="3"
+                               maxlength="100">
+                    </p>
+
+                    <p>
+                        <label for="email">Email <span class="required-mark">*</span></label><br>
+                        <input type="email"
+                               id="email"
+                               name="email"
+                               placeholder="name@example.edu"
+                               required>
+                    </p>
+
+                    <p>
+                        <label for="phone">Phone</label><br>
+                        <input type="tel" id="phone" name="phone" placeholder="+977-98XXXXXXXX">
+                    </p>
+
+                    <p>
+                        <label for="dob">Date of Birth</label><br>
+                        <input type="date" id="dob" name="dob">
+                    </p>
+
+                    <p>
+                        <label for="gender-male">Gender</label><br>
+                        <input type="radio" id="gender-male" name="gender" value="male" checked>
+                        <label for="gender-male">Male</label>
+
+                        <input type="radio" id="gender-female" name="gender" value="female">
+                        <label for="gender-female">Female</label>
+
+                        <input type="radio" id="gender-other" name="gender" value="other">
+                        <label for="gender-other">Other</label>
+                    </p>
+
+                    <p>
+                        <label for="photo">Profile Photo</label><br>
+                        <input type="file" id="photo" name="photo" accept="image/*">
+                    </p>
+                </fieldset>
+
+                <!-- ------------- PROFESSIONAL INFO ------------- -->
+                <fieldset id="fieldset-professional" class="fieldset">
+                    <legend>Professional Information</legend>
+
+                    <p>
+                        <label for="teacher-id">Teacher ID <span class="required-mark">*</span></label><br>
+                        <input type="text"
+                               id="teacher-id"
+                               name="teacher_id"
+                               placeholder="e.g. T-201"
+                               pattern="T-\d{3}"
+                               title="Format: T- followed by 3 digits (e.g. T-201)"
+                               required>
+                    </p>
+
+                    <p>
+                        <label for="department">Department <span class="required-mark">*</span></label><br>
+                        <select id="department" name="department" class="form-control" required>
+                            <option value="">— Select department —</option>
+                            <optgroup label="Science &amp; Technology">
+                                <option value="cs" selected>Computer Science</option>
+                                <option value="math">Mathematics</option>
+                                <option value="physics">Physics</option>
+                                <option value="chem">Chemistry</option>
+                            </optgroup>
+                            <optgroup label="Management">
+                                <option value="mgmt">Management</option>
+                                <option value="econ">Economics</option>
+                            </optgroup>
+                            <optgroup label="Humanities">
+                                <option value="eng">English</option>
+                                <option value="nep">Nepali</option>
+                            </optgroup>
+                        </select>
+                    </p>
+
+                    <p>
+                        <label for="designation">Designation <span class="required-mark">*</span></label><br>
+                        <select id="designation" name="designation" class="form-control" required>
+                            <option value="">— Select designation —</option>
+                            <option value="professor">Professor</option>
+                            <option value="assoc-prof" selected>Associate Professor</option>
+                            <option value="asst-prof">Assistant Professor</option>
+                            <option value="lecturer">Lecturer</option>
+                            <option value="asst-lecturer">Assistant Lecturer</option>
+                        </select>
+                    </p>
+
+                    <p>
+                        <label for="join-date">Date of Joining</label><br>
+                        <input type="date" id="join-date" name="join_date">
+                    </p>
+
+                    <p>
+                        <label for="office-hours">Office Hours (start)</label><br>
+                        <input type="time"
+                               id="office-hours"
+                               name="office_hours_start"
+                               min="06:00"
+                               max="18:00"
+                               value="10:00">
+                        <small>Between 06:00 and 18:00.</small>
+                    </p>
+
+                    <p>
+                        <label for="office-room">Office Room</label><br>
+                        <input type="text"
+                               id="office-room"
+                               name="office_room"
+                               placeholder="e.g. Room 205"
+                               maxlength="20">
+                    </p>
+
+                    <p>
+                        <label for="website">Personal / Faculty Website</label><br>
+                        <input type="url" id="website" name="website" placeholder="https://...">
+                    </p>
+
+                    <p>
+                        <label for="orcid">ORCID iD</label><br>
+                        <input type="text"
+                               id="orcid"
+                               name="orcid"
+                               placeholder="0000-0000-0000-0000"
+                               pattern="\d{4}-\d{4}-\d{4}-\d{3}[\dX]"
+                               title="Format: 0000-0000-0000-0000">
+                    </p>
+                </fieldset>
+
+                <!-- ------------- EXPERTISE ------------- -->
+                <fieldset id="fieldset-expertise" class="fieldset">
+                    <legend>Areas of Expertise</legend>
+
+                    <p>
+                        <label>Teaching Areas</label><br>
+                        <input type="checkbox" id="area-web" name="areas" value="web" checked>
+                        <label for="area-web">Web Technologies</label><br>
+
+                        <input type="checkbox" id="area-se" name="areas" value="se">
+                        <label for="area-se">Software Engineering</label><br>
+
+                        <input type="checkbox" id="area-db" name="areas" value="db">
+                        <label for="area-db">Databases</label><br>
+
+                        <input type="checkbox" id="area-net" name="areas" value="networking">
+                        <label for="area-net">Networking</label><br>
+
+                        <input type="checkbox" id="area-ai" name="areas" value="ai">
+                        <label for="area-ai">Artificial Intelligence</label>
+                    </p>
+
+                    <p>
+                        <label for="bio">Short Biography</label><br>
+                        <textarea id="bio"
+                                  name="bio"
+                                  rows="5"
+                                  cols="45"
+                                  maxlength="600"
+                                  placeholder="Teaching experience, research focus, etc."></textarea>
+                    </p>
+                </fieldset>
+
+                <!-- ------------- HIDDEN META ------------- -->
+                <input type="hidden" id="created-by" name="created_by" value="admin">
+                <input type="hidden" id="form-version" name="form_version" value="1.0">
+
+                <!-- ------------- ACTIONS ------------- -->
+                <fieldset id="fieldset-actions" class="fieldset">
+                    <legend>Actions</legend>
+                    <button type="submit" class="btn-primary">Save Teacher</button>
+                    <button type="reset" class="btn-reset">Clear Form</button>
+                    <a href="teachers.html" class="btn-cancel">Cancel</a>
+                </fieldset>
+
+            </form>
+        </section>
+
+    </main>
+
+    <!-- =================== FOOTER =================== -->
+    <footer id="site-footer" class="site-footer">
+        <p><a href="../index.html">&larr; Back to Home</a></p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Teacher roster for the Department of Computer Science — Profile Hub.">
+    <title>Teachers — Profile Hub</title>
+</head>
+<body>
+
+    <!-- =================== HEADER =================== -->
+    <header id="site-header" class="site-header">
+        <figure class="brand">
+            <img src="../assets/images/logo.png" alt="Profile Hub logo" width="48" height="48">
+            <figcaption>Profile Hub</figcaption>
+        </figure>
+        <p><strong>CSC329</strong> — Web Technology · Unit 2 Prototype</p>
+    </header>
+
+    <!-- =================== NAVIGATION =================== -->
+    <nav id="main-nav" class="main-nav" aria-label="Primary">
+        <ul>
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="students.html">Students</a></li>
+            <li><a href="teachers.html">Teachers</a></li>
+        </ul>
+    </nav>
+
+    <!-- =================== MAIN =================== -->
+    <main id="main-content">
+
+        <section id="page-intro" class="page-intro">
+            <h1>Teachers</h1>
+            <p>
+                Faculty members of the <strong>Department of Computer Science</strong>.
+                <small>Click a name to view the full profile.</small>
+            </p>
+        </section>
+
+        <section id="actions" class="actions">
+            <h2>Actions</h2>
+            <p><a href="add-teacher.html" class="btn-add">+ Add new teacher</a></p>
+        </section>
+
+        <section id="teacher-list" class="list">
+            <h2>All Teachers</h2>
+
+            <table id="teachers-table" class="data-table" border="1">
+                <caption>Teacher roster — Department of Computer Science</caption>
+                <thead>
+                    <tr>
+                        <th scope="col">#</th>
+                        <th scope="col">Name</th>
+                        <th scope="col">Department</th>
+                        <th scope="col">Designation</th>
+                        <th scope="col">Email</th>
+                        <th scope="col">Actions</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td><a href="teacher-detail.html">Dr. Ram Prasad</a></td>
+                        <td>Computer Science</td>
+                        <td>Professor</td>
+                        <td><a href="mailto:ram@example.edu">ram@example.edu</a></td>
+                        <td>
+                            <a href="teacher-detail.html">View</a> |
+                            <a href="edit-teacher.html">Edit</a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td><a href="teacher-detail.html">Sita Karki</a></td>
+                        <td>Computer Science</td>
+                        <td>Associate Professor</td>
+                        <td><a href="mailto:sita@example.edu">sita@example.edu</a></td>
+                        <td>
+                            <a href="teacher-detail.html">View</a> |
+                            <a href="edit-teacher.html">Edit</a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td><a href="teacher-detail.html">Hari Bahadur</a></td>
+                        <td>Mathematics</td>
+                        <td>Lecturer</td>
+                        <td><a href="mailto:hari@example.edu">hari@example.edu</a></td>
+                        <td>
+                            <a href="teacher-detail.html">View</a> |
+                            <a href="edit-teacher.html">Edit</a>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>4</td>
+                        <td><a href="teacher-detail.html">Gita Sharma</a></td>
+                        <td>Computer Science</td>
+                        <td>Assistant Lecturer</td>
+                        <td><a href="mailto:gita@example.edu">gita@example.edu</a></td>
+                        <td>
+                            <a href="teacher-detail.html">View</a> |
+                            <a href="edit-teacher.html">Edit</a>
+                        </td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <td colspan="6">Total: 4 teachers</td>
+                    </tr>
+                </tfoot>
+            </table>
+        </section>
+
+        <!-- =================== IFRAME DEMO =================== -->
+        <section id="location" class="map">
+            <h2>Department Location</h2>
+            <p>
+                The department is located on the 2nd floor of the academic block.
+                <small>Embedded via <code>&lt;iframe&gt;</code>.</small>
+            </p>
+            <figure>
+                <iframe src="https://himalayacollege.edu.np/"
+                        title="Himalaya Darshan College"
+                        name="dept-map"
+                        width="1024"
+                        height="500"
+                        loading="lazy"
+                        sandbox="allow-scripts allow-same-origin"
+                        allow="fullscreen"
+                        referrerpolicy="strict-origin-when-cross-origin"
+                        allowfullscreen>
+                    <p>Your browser does not support inline frames.</p>
+                </iframe>
+                <figcaption>Map — will point to the real campus map in Unit 3.</figcaption>
+            </figure>
+        </section>
+
+    </main>
+
+    <!-- =================== FOOTER =================== -->
+    <footer id="site-footer" class="site-footer">
+        <p>
+            <a href="../index.html">&larr; Back to Home</a> |
+            <a href="mailto:course@example.edu">Contact the instructor</a>
+        </p>
+    </footer>
+
+</body>
+</html>

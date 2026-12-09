@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Profile Hub — a plain HTML prototype for managing student and teacher profiles.">
+    <meta name="author" content="CSC329 Web Technology">
+    <title>Profile Hub — Home</title>
+</head>
+<body onload="/* Unit 4 will use this: window.onload */">
+
+    <!-- =================== HEADER =================== -->
+    <header id="site-header" class="site-header">
+        <figure class="brand">
+            <img src="assets/images/logo.png" alt="Profile Hub logo" width="64" height="64">
+            <figcaption>Profile Hub</figcaption>
+        </figure>
+        <p><strong>CSC329</strong> — Web Technology · Unit 2 Prototype</p>
+    </header>
+
+    <!-- =================== NAVIGATION =================== -->
+    <nav id="main-nav" class="main-nav" aria-label="Primary">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="pages/students.html">Students</a></li>
+            <li><a href="pages/teachers.html">Teachers</a></li>
+            <li><a href="#about">About</a></li>
+        </ul>
+    </nav>
+
+    <!-- =================== MAIN =================== -->
+    <main id="main-content">
+
+        <section id="hero" class="hero">
+            <h1>Welcome to Profile Hub</h1>
+            <p>
+                A static HTML prototype for recording <strong>student</strong>
+                and <strong>teacher</strong> profiles.
+                <small>(No CSS, no JS — yet.)</small>
+            </p>
+        </section>
+
+        <section id="quick-links" class="quick-links">
+            <h2>Quick Actions</h2>
+            <ul>
+                <li><a href="pages/students.html">View all students</a></li>
+                <li><a href="pages/add-student.html">Add a student</a></li>
+                <li><a href="pages/teachers.html">View all teachers</a></li>
+                <li><a href="pages/add-teacher.html">Add a teacher</a></li>
+            </ul>
+        </section>
+
+        <section id="about" class="about">
+            <h2>About this project</h2>
+            <p>
+                This project is built in stages. Right now it is
+                <em>pure HTML</em>. In later units we will attach a
+                <span class="hint">stylesheet</span> and then a
+                <span class="hint">script</span> without rewriting the markup.
+            </p>
+
+            <h3>Roadmap</h3>
+            <ol type="I" class="roadmap">
+                <li>Unit 2 — HTML structure (you are here)</li>
+                <li>Unit 3 — CSS presentation</li>
+                <li>Unit 4 — JavaScript behaviour</li>
+                <li>Unit 6 — PHP &amp; MySQL persistence</li>
+            </ol>
+
+            <h3>Key terms</h3>
+            <dl class="glossary">
+                <dt>HTML</dt>
+                <dd>HyperText Markup Language — structure and meaning.</dd>
+                <dt>CSS</dt>
+                <dd>Cascading Style Sheets — visual presentation.</dd>
+                <dt>JS</dt>
+                <dd>JavaScript — client-side behaviour and interactivity.</dd>
+            </dl>
+        </section>
+
+        <section id="media" class="media-demo">
+            <h2>Media &amp; Canvas Demo</h2>
+            <p>Native HTML5 media elements:</p>
+
+            <figure>
+                <audio controls class="demo-audio">
+                    <source src="assets/audio/welcome.mp3" type="audio/mpeg">
+                    Your browser does not support the audio element.
+                </audio>
+                <figcaption>Welcome audio</figcaption>
+            </figure>
+
+            <figure>
+                <video controls width="480" height="270" poster="assets/images/avatar-placeholder.png" class="demo-video">
+                    <source src="assets/video/intro.mp4" type="video/mp4">
+                    Your browser does not support the video element.
+                </video>
+                <figcaption>Intro video</figcaption>
+            </figure>
+
+            <figure>
+                <canvas id="demo-canvas" class="demo-canvas" width="300" height="150">
+                    Your browser does not support the canvas element.
+                </canvas>
+                <figcaption>2D drawing surface — will be drawn in Unit 4.</figcaption>
+            </figure>
+        </section>
+
+    </main>
+
+    <!-- =================== FOOTER =================== -->
+    <footer id="site-footer" class="site-footer">
+        <p>
+            &copy; 2025 <span class="brand-name">Profile Hub</span> —
+            B.Sc. CSIT · Tribhuvan University.
+        </p>
+        <p>
+            <a href="mailto:course@example.edu">Contact the instructor</a>
+        </p>
+    </footer>
+
+</body>
+</html>

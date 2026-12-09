@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Profile of Dr. Ram Prasad — teacher profile in Profile Hub.">
+    <title>Dr. Ram Prasad — Profile Hub</title>
+</head>
+<body>
+
+    <!-- =================== HEADER =================== -->
+    <header id="site-header" class="site-header">
+        <nav id="main-nav" class="main-nav" aria-label="Primary">
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="students.html">Students</a></li>
+                <li><a href="teachers.html">Teachers</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- =================== MAIN =================== -->
+    <main id="main-content">
+
+        <article id="profile" class="profile-card">
+
+            <!-- ------------- PROFILE HEADER ------------- -->
+            <header class="profile-header">
+                <h1>Dr. Ram Prasad</h1>
+                <p class="subtitle">
+                    <strong>Professor</strong> —
+                    Department of Computer Science
+                </p>
+            </header>
+
+            <!-- ------------- PHOTO ------------- -->
+            <figure class="profile-photo">
+                <img src="../assets/images/avatar-placeholder.png"
+                     alt="Profile photo of Dr. Ram Prasad"
+                     width="180" height="180">
+                <figcaption>Faculty photo</figcaption>
+            </figure>
+
+            <!-- ------------- BIO ------------- -->
+            <section id="bio" class="bio">
+                <h2>Biography</h2>
+                <p>
+                    Dr. Prasad has taught <strong>Web Technology</strong> and
+                    <em>Software Engineering</em> for over 15 years. His research
+                    focuses on <span class="hint">semantic markup</span> and
+                    accessibility-first web design.
+                </p>
+                <p>
+                    Office hours: <time datetime="2025-01-01T10:00">Sun–Wed, 10:00–12:00</time>
+                    <small>(Room 205, Academic Block)</small>
+                </p>
+            </section>
+
+            <!-- ------------- DETAILS ------------- -->
+            <section id="details" class="details">
+                <h2>Details</h2>
+                <dl>
+                    <dt>Teacher ID</dt><dd>201</dd>
+                    <dt>Department</dt><dd>Computer Science</dd>
+                    <dt>Designation</dt><dd>Professor</dd>
+                    <dt>Email</dt><dd><a href="mailto:ram@example.edu">ram@example.edu</a></dd>
+                    <dt>Phone</dt><dd>+977-98XXXXXXXX</dd>
+                    <dt>Joined</dt><dd><time datetime="2010-08-01">August 2010</time></dd>
+                    <dt>Specialization</dt><dd>Web Technologies, Software Engineering</dd>
+                </dl>
+            </section>
+
+            <!-- ------------- TEACHING LOAD ------------- -->
+            <section id="teaching" class="teaching">
+                <h2>Teaching Load (Current Semester)</h2>
+                <table id="teaching-table" class="data-table" border="1">
+                    <caption>Assigned courses — Semester 5</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Code</th>
+                            <th scope="col">Title</th>
+                            <th scope="col">Programme</th>
+                            <th scope="col">Credits</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>CSC329</td><td>Web Technology</td><td>B.Sc. CSIT</td><td>3</td></tr>
+                        <tr><td>CSC340</td><td>Software Engineering</td><td>B.Sc. CSIT</td><td>3</td></tr>
+                        <tr><td>CSC410</td><td>Semantic Web</td><td>M.Sc. CSIT</td><td>3</td></tr>
+                    </tbody>
+                    <tfoot>
+                        <tr><td colspan="4">Total: 3 courses · 9 credits</td></tr>
+                    </tfoot>
+                </table>
+            </section>
+
+            <!-- ------------- PUBLICATIONS ------------- -->
+            <section id="publications" class="publications">
+                <h2>Recent Publications</h2>
+                <ol reversed start="3" class="publication-list">
+                    <li>
+                        <cite>Teaching HTML Semantics to Undergraduates</cite> — 2024
+                        <small>Journal of Web Education</small>
+                    </li>
+                    <li>
+                        <cite>Accessibility First: A Classroom Approach</cite> — 2023
+                        <small>TU Computing Conference</small>
+                    </li>
+                    <li>
+                        <cite>Intro to Markup Languages</cite> — 2022
+                        <small>Technical Report, TU</small>
+                    </li>
+                </ol>
+            </section>
+
+            <!-- ------------- SKILLS (unordered list) ------------- -->
+            <section id="skills" class="skills">
+                <h2>Areas of Expertise</h2>
+                <ul class="skill-list">
+                    <li>HTML5 &amp; Semantic Markup</li>
+                    <li>CSS Layout &amp; Responsive Design</li>
+                    <li>JavaScript (ES6+)</li>
+                    <li>PHP &amp; MySQL</li>
+                    <li>Web Accessibility (WCAG)</li>
+                </ul>
+            </section>
+
+            <!-- ------------- CONTACT FORM (quick note) ------------- -->
+            <section id="contact" class="quick-contact">
+                <h2>Send a Quick Note</h2>
+                <form action="/teachers/contact" method="post" class="form" onsubmit="return false;">
+                    <p>
+                        <label for="contact-from">Your Email</label><br>
+                        <input type="email" id="contact-from" name="from" required>
+                    </p>
+                    <p>
+                        <label for="contact-message">Message</label><br>
+                        <textarea id="contact-message" name="message" rows="4" cols="40" maxlength="300" required></textarea>
+                    </p>
+                    <p>
+                        <button type="submit" class="btn-primary">Send</button>
+                        <button type="reset" class="btn-reset">Clear</button>
+                    </p>
+                </form>
+            </section>
+
+            <!-- ------------- ACTIONS ------------- -->
+            <section id="actions" class="actions">
+                <h2>Actions</h2>
+                <p>
+                    <a href="edit-teacher.html" class="btn-edit">Edit profile</a> |
+                    <a href="teachers.html">Back to list</a>
+                </p>
+            </section>
+
+        </article>
+
+    </main>
+
+    <!-- =================== FOOTER =================== -->
+    <footer id="site-footer" class="site-footer">
+        <p><a href="../index.html">&larr; Back to Home</a></p>
+    </footer>
+
+</body>
+</html>

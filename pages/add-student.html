@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Student — Profile Hub</title>
+</head>
+<body>
+
+    <header class="site-header">
+        <nav class="main-nav" aria-label="Primary">
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="students.html">Students</a></li>
+                <li><a href="teachers.html">Teachers</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main-content">
+
+        <section class="form-section">
+            <h1>Add New Student</h1>
+            <p><small>Fields marked <span class="required-mark">*</span> are required.</small></p>
+
+            <!--
+                NOTE: action is a fake endpoint for now.
+                It will be wired to PHP in Unit 6.
+            -->
+            <form id="student-form"
+                  class="form"
+                  action="/students/create"
+                  method="post"
+                  enctype="multipart/form-data"
+                  onsubmit="/* Unit 4 will validate here */ return false;">
+
+                <!-- ------------- PERSONAL INFO ------------- -->
+                <fieldset id="fieldset-personal" class="fieldset">
+                    <legend>Personal Information</legend>
+
+                    <p>
+                        <label for="fullname">Full Name <span class="required-mark">*</span></label><br>
+                        <input type="text"
+                               id="fullname"
+                               name="fullname"
+                               placeholder="e.g. Asha Shrestha"
+                               required
+                               minlength="3"
+                               maxlength="100">
+                    </p>
+
+                    <p>
+                        <label for="email">Email <span class="required-mark">*</span></label><br>
+                        <input type="email"
+                               id="email"
+                               name="email"
+                               placeholder="name@example.com"
+                               required>
+                    </p>
+
+                    <p>
+                        <label for="phone">Phone</label><br>
+                        <input type="tel" id="phone" name="phone" placeholder="+977-98XXXXXXXX">
+                    </p>
+
+                    <p>
+                        <label for="dob">Date of Birth</label><br>
+                        <input type="date" id="dob" name="dob">
+                    </p>
+
+                    <p>
+                        <label for="gender-male">Gender</label><br>
+                        <input type="radio" id="gender-male" name="gender" value="male" checked>
+                        <label for="gender-male">Male</label>
+
+                        <input type="radio" id="gender-female" name="gender" value="female">
+                        <label for="gender-female">Female</label>
+
+                        <input type="radio" id="gender-other" name="gender" value="other">
+                        <label for="gender-other">Other</label>
+                    </p>
+
+                    <p>
+                        <label for="photo">Profile Photo</label><br>
+                        <input type="file" id="photo" name="photo" accept="image/*">
+                    </p>
+                </fieldset>
+
+                <!-- ------------- ACADEMIC INFO ------------- -->
+                <fieldset id="fieldset-academic" class="fieldset">
+                    <legend>Academic Information</legend>
+
+                    <p>
+                        <label for="rollno">Roll Number <span class="required-mark">*</span></label><br>
+                        <input type="number"
+                               id="rollno"
+                               name="rollno"
+                               min="1"
+                               max="999"
+                               required>
+                    </p>
+
+                    <p>
+                        <label for="semester">Semester</label><br>
+                        <select id="semester" name="semester" class="form-control">
+                            <optgroup label="Undergraduate">
+                                <option value="1">1st Semester</option>
+                                <option value="2">2nd Semester</option>
+                                <option value="3">3rd Semester</option>
+                                <option value="4">4th Semester</option>
+                                <option value="5" selected>5th Semester</option>
+                                <option value="6">6th Semester</option>
+                                <option value="7">7th Semester</option>
+                                <option value="8">8th Semester</option>
+                            </optgroup>
+                        </select>
+                    </p>
+
+                    <p>
+                        <label for="website">Personal Website</label><br>
+                        <input type="url" id="website" name="website" placeholder="https://...">
+                    </p>
+
+                    <p>
+                        <label>Interests</label><br>
+                        <input type="checkbox" id="int-web" name="interests" value="web" checked>
+                        <label for="int-web">Web Development</label><br>
+
+                        <input type="checkbox" id="int-ai" name="interests" value="ai">
+                        <label for="int-ai">Artificial Intelligence</label><br>
+
+                        <input type="checkbox" id="int-net" name="interests" value="networking">
+                        <label for="int-net">Networking</label>
+                    </p>
+
+                    <p>
+                        <label for="bio">Short Bio</label><br>
+                        <textarea id="bio"
+                                  name="bio"
+                                  rows="5"
+                                  cols="40"
+                                  maxlength="500"
+                                  placeholder="Tell us about yourself..."></textarea>
+                    </p>
+                </fieldset>
+
+                <!-- ------------- HIDDEN META ------------- -->
+                <input type="hidden" id="created-by" name="created_by" value="admin">
+                <input type="hidden" id="form-version" name="form_version" value="1.0">
+
+                <!-- ------------- ACTIONS ------------- -->
+                <fieldset id="fieldset-actions" class="fieldset">
+                    <legend>Actions</legend>
+                    <button type="submit" class="btn-primary">Save Student</button>
+                    <button type="reset" class="btn-reset">Clear Form</button>
+                    <a href="students.html" class="btn-cancel">Cancel</a>
+                </fieldset>
+
+            </form>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <p><a href="../index.html">&larr; Back to Home</a></p>
+    </footer>
+
+</body>
+</html>
